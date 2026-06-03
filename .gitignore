@@ -1,0 +1,24 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+venv/
+
+# Generated test outputs
+data/*.csv
+plots/*.png
+reports/*.pdf
+
+# Keep example outputs
+!examples/*.csv
+!examples/*.png
+!examples/*.pdf
+
+# VS Code settings
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
